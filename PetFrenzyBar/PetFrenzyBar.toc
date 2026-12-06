@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Pet Frenzy Bar
+## Notes: Independent movable hunter pet Frenzy aura indicator.
+## Version: 1.0.0
+## SavedVariablesPerCharacter: PetFrenzyBarPosition
+
+PetFrenzyBar.lua
